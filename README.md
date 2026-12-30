@@ -11,4 +11,5 @@
 | [0180-consecutive-numbers](https://github.com/krishita999/leetcode_sql/tree/main/0180-consecutive-numbers/) | Medium |
 | [0182-duplicate-emails](https://github.com/krishita999/leetcode_sql/tree/main/0182-duplicate-emails/) | Easy |
 | [0183-customers-who-never-order](https://github.com/krishita999/leetcode_sql/tree/main/0183-customers-who-never-order/) | Easy |
+| [0184-department-highest-salary](https://github.com/krishita999/leetcode_sql/tree/main/0184-department-highest-salary/) | Medium |
 <!---LeetCode Topics End-->
